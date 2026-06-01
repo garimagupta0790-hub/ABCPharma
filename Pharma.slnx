@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ABCPharmaApp/PharmaWeb.csproj" />
+  <Project Path="PharmaAPI/PharmaAPI.csproj" />
+</Solution>

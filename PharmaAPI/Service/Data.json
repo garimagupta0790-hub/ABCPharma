@@ -1,0 +1,58 @@
+{
+  "medicines": [
+    {
+      "id": 1,
+      "fullName": "Paracetamol 500mg",
+      "notes": "Pain relief",
+      "expiryDate": "2026-07-15T00:00:00",
+      "quantity": 25,
+      "price": 12.50,
+      "brand": "ABC Pharma"
+    },
+    {
+      "id": 2,
+      "fullName": "Ibuprofen 400mg",
+      "notes": "Anti-inflammatory",
+      "expiryDate": "2026-06-05T00:00:00",
+      "quantity": 3,
+      "price": 20.00,
+      "brand": "PharmaCare"
+    },
+    {
+      "id": 3,
+      "fullName": "Disprin",
+      "notes": "dd",
+      "expiryDate": "2026-08-29T00:00:00",
+      "quantity": 3,
+      "price": 12,
+      "brand": "Disprin"
+    },
+    {
+      "id": 4,
+      "fullName": "AtoZ",
+      "notes": "",
+      "expiryDate": "2026-08-05T00:00:00",
+      "quantity": 12,
+      "price": 200,
+      "brand": "Mankind"
+    },
+    {
+      "id": 5,
+      "fullName": "Total",
+      "notes": "",
+      "expiryDate": "2026-05-26T00:00:00",
+      "quantity": 1,
+      "price": 400,
+      "brand": "Mankind"
+    }
+  ],
+  "sales": [
+    {
+      "Id": 1,
+      "MedicineId": 2,
+      "QuantitySold": 2,
+      "SaleDate": "2026-05-30T12:16:42.94Z",
+      "TotalPrice": 100
+    }
+  ]
+}
