@@ -29,6 +29,7 @@ namespace PharmaAPI.Service
         {
             var json = JsonSerializer.Serialize(data, new JsonSerializerOptions { WriteIndented = true });
             File.WriteAllText(_filePath, json);
+
         }
 
         public List<Medicine> GetMedicines() 
